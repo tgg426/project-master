@@ -1,0 +1,31 @@
+{
+  "hash": "6194c5f5",
+  "configHash": "8ae5f75c",
+  "lockfileHash": "c0d992e1",
+  "browserHash": "79f2487c",
+  "optimized": {
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "50ea6eac",
+      "needsInterop": false
+    },
+    "element-plus": {
+      "src": "../../node_modules/element-plus/es/index.mjs",
+      "file": "element-plus.js",
+      "fileHash": "37da79fe",
+      "needsInterop": false
+    },
+    "vue-router": {
+      "src": "../../node_modules/vue-router/dist/vue-router.mjs",
+      "file": "vue-router.js",
+      "fileHash": "056e5ac7",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-R4YSGS3C": {
+      "file": "chunk-R4YSGS3C.js"
+    }
+  }
+}
